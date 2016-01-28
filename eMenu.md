@@ -2,6 +2,9 @@
 
 ![eMenu](http://getemenu.com/images/getemenu_page_pic.jpg)
 
+
+The Static menus given in the restaurants could not provide the most experienced feel for the customers. It also has no expertise in meeting the restaurants specific needs.Also, updating the menu cards for price change, add/remove recipes or add promotions to attract customers is expensive and also unsustainable. These problems instilled the idea of building eMenu application in order to solve the above stated problems.
+
 Restaurants should replace static menus with eMenu in order to provide the ultimate customer experience and increase in revenue.The advantages are listed below but are not limited to:
 
 * Unlike menus printed on paper, eMenu provides the opportunity for customers to experience the interactive menus to find out more about the intuitive food and to have a look at perfect tempting pictures.
