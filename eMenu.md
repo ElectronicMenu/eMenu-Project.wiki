@@ -1,5 +1,6 @@
-**Welcome to the eMenu-Project wiki!**![](images/getemenu_page_pic.jpg)
+**Welcome to the eMenu-Project wiki!**
 
+![eMenu](http://getemenu.com/images/getemenu_page_pic.jpg)
 Restaurants should replace static menus with eMenu in order to provide the ultimate customer experience and increase in revenue.The advantages are listed below but are not limited to:
 
 * Unlike menus printed on paper, eMenu provides the opportunity for customers to experience the interactive menus to find out more about the intuitive food and to have a look at perfect tempting pictures.
